@@ -1,0 +1,5 @@
+INFO: User admin logged in
+WARNING: High CPU usage
+CRITICAL: Firewall service stopped
+INFO: User guest logged out
+CRITICAL: Unauthorized access attempt
