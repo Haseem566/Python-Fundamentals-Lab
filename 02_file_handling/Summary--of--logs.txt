@@ -1,0 +1,10 @@
+LOG SUMMARY REPORT
+ERROR:3
+WARNING:1
+INFO:2
+CRITICAL:0
+
+-- ERROR DETAILS --
+-  Database connection failed
+-  Invalid API key
+-  Database timeout
