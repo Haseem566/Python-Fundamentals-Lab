@@ -1,6 +1,4 @@
-import json
-from ipaddress import summarize_address_range
-
+## Analyzes app.log, counts log severities, and exports summary report with error details
 
 def log_analyzer():
     try:
