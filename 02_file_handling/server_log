@@ -1,3 +1,5 @@
+# This is the file which is used in the "Parse_log.py" project to learn file handling
+
 INFO: User admin logged in
 WARNING: High CPU usage
 CRITICAL: Firewall service stopped
